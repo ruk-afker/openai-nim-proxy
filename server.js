@@ -30,7 +30,7 @@ const MODEL_MAPPING = {
   'gpt-4':         process.env.MODEL_MID    || 'nvidia/nemotron-3-ultra-550b-a55b',
   'gpt-4-turbo':   process.env.MODEL_LARGE  || 'z-ai/glm-5.3-flash',
   'gpt-4o':        process.env.MODEL_BEST   || 'nvidia/nemotron-3.5-super-vl-120b-a12b',
-  'claude-3-opus': process.env.MODEL_ALT    || 'google/gemma-3-4b-it',
+  'claude-3-opus': process.env.MODEL_ALT    || 'poolside/laguna-xs-2.1',
   'o1':            process.env.MODEL_REASON || 'moonshotai/kimi-k3.1-pro',
 };
 
